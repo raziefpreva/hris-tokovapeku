@@ -106,7 +106,7 @@ function AuthPage() {
     <div className="min-h-screen flex items-center justify-center bg-gradient-to-br from-background via-secondary/40 to-accent/30 px-4">
       <Card className="w-full max-w-md shadow-xl border-border/60">
         <CardHeader className="space-y-3 text-center">
-          <img src={logo} alt="Tokovapeku" className="mx-auto h-36 w-auto object-contain" />
+          <img src={logo} alt="Tokovapeku" className="mx-auto h-28 w-auto object-contain" />
           <div>
             <CardTitle className="text-2xl">Tokovapeku HRIS</CardTitle>
             <CardDescription>Task Management & Checklist Kerja</CardDescription>

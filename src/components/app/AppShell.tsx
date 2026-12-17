@@ -116,7 +116,7 @@ export function AppShell({
     <div className="min-h-screen bg-secondary/30">
       <aside className="fixed inset-y-0 left-0 hidden w-64 border-r bg-card lg:flex lg:flex-col">
         <div className="flex h-16 items-center gap-2 border-b px-5">
-          <img src={logo} alt="Tokovapeku" className="h-9 w-9 object-contain" />
+          <img src={logo} alt="Tokovapeku" className="h-10 w-auto object-contain" />
           <div>
             <p className="font-semibold leading-tight">Tokovapeku HRIS</p>
             <p className="text-[10px] uppercase tracking-wider text-muted-foreground">
@@ -157,7 +157,7 @@ export function AppShell({
               <DialogDescription>Navigasi utama Tokovapeku HRIS</DialogDescription>
             </VisuallyHidden>
             <div className="flex h-16 items-center gap-2 border-b px-5">
-              <img src={logo} alt="Tokovapeku" className="h-9 w-9 object-contain" />
+              <img src={logo} alt="Tokovapeku" className="h-10 w-auto object-contain" />
               <div>
                 <p className="font-semibold leading-tight">Tokovapeku HRIS</p>
                 <p className="text-[10px] uppercase tracking-wider text-muted-foreground">
@@ -184,7 +184,7 @@ export function AppShell({
           </SheetContent>
         </Sheet>
         <div className="flex items-center gap-2">
-          <img src={logo} alt="Tokovapeku" className="h-6 w-6 object-contain" />
+          <img src={logo} alt="Tokovapeku" className="h-8 w-auto object-contain" />
           <span className="font-semibold">Tokovapeku HRIS</span>
         </div>
         <Button size="sm" variant="destructive" onClick={logout}>
